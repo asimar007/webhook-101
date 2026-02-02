@@ -13,6 +13,11 @@ Think of it like this:
 
 That's it. No magic.
 
+## Simulation
+https://github.com/user-attachments/assets/b38b673f-591c-4057-b87a-d088b0debe17
+
+
+
 ## Webhook vs Polling
 
 ```
